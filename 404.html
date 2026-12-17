@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 - Упс</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: #000;
+      color: #fff;
+      height: 100%;
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    .error-code {
+      font-size: 15vw;
+      font-weight: bold;
+      margin: 0;
+    }
+    .message {
+      font-size: 5vw;
+      margin-top: 1rem;
+    }
+    @media (min-width: 768px) {
+      .error-code {
+        font-size: 8rem;
+      }
+      .message {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="error-code">404</div>
+    <div class="message">Упс, сайт временно не доступен</div>
+  </div>
+</body>
+</html>
